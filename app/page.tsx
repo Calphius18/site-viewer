@@ -12,7 +12,7 @@ interface Website {
 
 const websites: Website[] = [{
   name: "Product API",
-  url: "https://tradia-admin-service.dev.tradia.store/swagger/v1/swagger.json",
+  url: "https://tradia-admin-service.dev.tradia.store/swagger/index.html",
   description: "Manage products, categories, and inventory"
 },
 {
@@ -53,13 +53,8 @@ export default function HomePage() {
   };
 
   return (
-    <div className="container mx-auto p-4 max-w-5xl h-screen flex flex-col">
-      <h1 className="text-4xl font-extrabold mb-8 text-center text-gray-900">Website Viewer</h1>
-
+    <div className="container mx-auto p-4 w-full h-screen flex flex-col">
       <div className="mb-6">
-        <label htmlFor="website-select" className="block text-lg font-semibold text-gray-700 mb-2">
-          Select a website to view:
-        </label>
         <select
           id="website-select"
           onChange={handleSelect}
