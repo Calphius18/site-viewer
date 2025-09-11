@@ -19,3 +19,18 @@ This is a simple **Site Viewer** built with **Next.js** and **TypeScript**. It a
 ```bash
 git clone https://github.com/Calphius18/site-viewer.git
 cd site-viewer
+```
+
+### 📦 Install Dependencies
+``` bash
+npm install
+# or
+yarn
+```
+### 🧪 Run the Development Server
+``` bash
+npm run dev
+# or
+yarn dev
+```
+The app will be available at http://localhost:3000
